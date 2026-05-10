@@ -41,3 +41,8 @@ const val FIVE_SECONDS: Long = 5
 const val ONE_DAY: Long = 1
 const val SEVEN_DAYS: Long = 7
 const val THIRTY_DAYS: Long = 30
+
+// additional challenge, adding constants for 1/2/3 minute as seconds
+const val ONE_MINUTE: Long = 60
+const val TWO_MINUTES: Long = 120
+const val THREE_MINUTES: Long = 180

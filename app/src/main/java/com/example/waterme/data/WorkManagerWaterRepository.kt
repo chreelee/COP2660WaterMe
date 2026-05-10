@@ -25,6 +25,9 @@ import com.example.waterme.model.Plant
 import com.example.waterme.worker.WaterReminderWorker
 import java.util.concurrent.TimeUnit
 
+// FIRST, enable notifications on the app according to ReadMe and video instructions found
+// at https://www.youtube.com/watch?v=E0eLKqGgr_4
+
 class WorkManagerWaterRepository(context: Context) : WaterRepository {
     private val workManager = WorkManager.getInstance(context)
 
